@@ -1,16 +1,148 @@
+let form = document.querySelector("form");
+let input = document.querySelectorAll("input");
+
+form.addEventListener("submit", function (dets) {
+         dets.preventDefault();
+
+         console.log(
+                  input[0].value,
+                  input[1].value,
+                  input[2].value,
+                  input[3].value,
+         );
+});
  
 
 
-let h1 = document.querySelector("h1");
 
-window.addEventListener("keydown", function (dets) {
-         if (dets.key === " ") {
-                  h1.textContent = "spc";
-         } else {
-             h1.textContent = dets.key;       
-        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// let btn = document.querySelector("#btn");
+//  let file = document.querySelector("#file");
+
+// btn.addEventListener("click", function () {
+//          file.click();
+// });
+
+// file.addEventListener("change", function (dets) {
+//          const file = dets.target.Files[0];
+//          if (file) {
+//                   btn.textContent = file.name;
+//          }
+// });
+
+
+// let h1 = document.querySelector("h1");
+
+// window.addEventListener("keydown", function (dets) {
+//          if (dets.key === " ") {
+//                   h1.textContent = "spc";
+//          } else {
+//              h1.textContent = dets.key;       
+//         }
        
-});
+// });
 
 
 
