@@ -1,0 +1,250 @@
+ 
+
+
+let h1 = document.querySelector("h1");
+
+window.addEventListener("keydown", function (dets) {
+         if (dets.key === " ") {
+                  h1.textContent = "spc";
+         } else {
+             h1.textContent = dets.key;       
+        }
+       
+});
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// change event tab chalta hai jab aapka kio input select ya textarea mein kio change hojaaye
+
+// let sel = document.querySelector("select");
+// let device = document.querySelector("#device");
+
+
+// sel.addEventListener("change", function (dets) {
+//          device.textContent = `${dets.target.value} Device Selected`; 
+// });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// let btn = document.querySelector("#btn");
+// btn.addEventListener("click", function () {
+//          btn.style.color = "Red";
+
+//            console.log("button click");
+// });
+  //  click events //
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// let input = document.querySelector("input");
+
+// input.addEventListener("input", function (dets) {
+//          if (dets.data !== null) {
+//           console.log(dets.data);
+//          }
+         
+// });
+    
+  // jab bhi input lena hoga to tab bhi inputlistener events //
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// let p = document.querySelector("p");
+
+//        function dblclick () { 
+//            p.style.color = "blue";
+//        }
+      
+// p.addEventListener("dblclick", dblclick);
+// p.removeEventListener("dblclick", dblclick);
+// event removeEventListener ko use krka event ko renove krna 
+
+
+//  let p = document.querySelector("p");
+//  p.addEventListener("dblclick", function () {
+//           p.style.color = "blue";
+//         });
+// addEventListener pe  double click  krna pe event hota hai 
+
+
+// let p = document.querySelector("p");
+// p.addEventListener("click", function () {
+//          p.style.color = "blue";
+//          });
+// addEventListener sa hmm ak bar click krka color change kr skta hai //
+
