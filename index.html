@@ -59,9 +59,15 @@
                        .profile{
                               width:50px;
                               height:50px;
-                              background-color: darkcyan;
                               border-radius: 50%;
                               margin-bottom: 9px;
+                              overflow: hidden;
+                      }
+
+                      .profile img {
+                           width: 100%;
+                           height: 100%;
+                           object-fit: cover;
                       }
 
                        .card h5{
@@ -80,15 +86,10 @@
 <body>
           <div id="main">
             <form action="">
-                  <input type="text" placeholder="name"><input type="text" placeholder="age">     <input type="text" placeholder="email">     <input type="text" placeholder="profile pic">
+                  <input type="text" placeholder="Profile pic">  <input type="text" placeholder="Name">     <input type="text" placeholder="Occupation"> 
+                      <input type="text" placeholder="info">
                   <input type="submit">
             </form>
-            <div class="card">
-                 <div  class="profile"></div>
-                 <h3>Ravi jha</h3>
-                 <h5>Creative Coder</h5>
-                 <P>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Mollitia, ducimus, laudantium repellendus quidem ex illo rem dolorem neque cum nam nostrum deleniti excepturi.</P>
-            </div>
             </div>
          <script src="script.js"></script>
 </body>
