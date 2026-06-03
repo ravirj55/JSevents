@@ -1,52 +1,185 @@
-let form = document.querySelector("form");
-let input = document.querySelectorAll("input");
-let main = document.querySelector("#main");
-
-form.addEventListener("submit", function (dets) {
-         dets.preventDefault();
-
-         let card = document.createElement("div");
-         card.classList.add("card");
-         
-
-         let profile = document.createElement("div");
-         profile.classList.add("profile");
-
-       
-         let img = document.createElement("img");
-  img.setAttribute("src", input[0].value);
- 
-
-         let h3 = document.createElement("h3");
-         h3.textContent =  input [1].value;
-         let h5 = document.createElement("h5");
-         h5.textContent =  input [2].value;
-         let p = document.createElement("p");
-         p.textContent =  input [3].value;
+let a = document.querySelector(".a");
+let b = document.querySelector(".b");
+let c = document.querySelector(".c");
+let btn = document.querySelector(".button");
 
 
-         profile.appendChild(img);
-         card.appendChild(profile);
-
-
-         card.appendChild(h3);
-         card.appendChild(h5);
-         card.appendChild(p);
-
-
-
-  main.appendChild(card);
-  
-  input.forEach(function (inp) {
-    if (inp.type !== "submit") {
-          inp.value = "";
-    }
-  });
+  btn.addEventListener("click", function () {
+    console.log("button click");
+    
 });
 
- 
+     c.addEventListener("click", function () {
+  console.log("C click");
+     },true);
+
+         b.addEventListener("click", function () {
+  console.log("B click");
+});
+        
+            a.addEventListener("click", function () {
+  console.log("A click");
+            },
+              true);
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Event object  dets ma store of information // 
+// let ab = document.querySelector("#ab");
+// ab.addEventListener("click", function(dets){
+//   console.log(dets);
+// });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// let abcd = document.querySelector("raj");
+
+
+
+// window.addEventListener("mousemove", function (dets) {
+//   raj.style.top = dets.clientY + "px";
+//   raj.style.left = dets.clientX + "px";
+// });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// mouseover kiss element ma hover hota hai //
+// let raj = document.querySelector("#raj");
+
+// raj.addEventListener("mouseover", function () {
+//   raj.style.background = "blue";
+// });
+
+// raj.addEventListener("mouseout", function () {
+//   raj.style.background = "Red";
+// });
 
 
 
