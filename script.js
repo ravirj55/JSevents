@@ -1,26 +1,144 @@
-let a = document.querySelector(".a");
-let b = document.querySelector(".b");
-let c = document.querySelector(".c");
-let btn = document.querySelector(".button");
+let inp  = document.querySelector("input");
+let span  = document.querySelector("span");
+
+inp.addEventListener("input", function () {
+  let left = 20 - inp.value.length;
+  span.textContent = left;
+
+  if (left < 0) {
+    span.style.color = "red";
+  } else {
+    span.style.color = "black";
+  }
+});
 
 
-  btn.addEventListener("click", function () {
-    console.log("button click");
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// let a = document.querySelector(".a");
+// let b = document.querySelector(".b");
+// let c = document.querySelector(".c");
+// let btn = document.querySelector(".button");
+
+
+//   btn.addEventListener("click", function () {
+//     console.log("button click");
     
-});
+// });
 
-     c.addEventListener("click", function () {
-  console.log("C click");
-     },true);
-
-         b.addEventListener("click", function () {
-  console.log("B click");
-});
+//      c.addEventListener("click", function () {
+//   console.log("C click");
+//      },true);
+ 
+//          b.addEventListener("click", function () {
+//   console.log("B click");
+// });
         
-            a.addEventListener("click", function () {
-  console.log("A click");
-            },
-              true);
+//             a.addEventListener("click", function () {
+//   console.log("A click");
+//             },
+//               true);
 
 
 
